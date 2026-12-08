@@ -1,5 +1,7 @@
 # pyflowstep
 
+![pyflowstep banner](https://raw.githubusercontent.com/aaltatan/pyflowstep/main/.github/social-preview.png)
+
 A lightweight, typed Python library for composing functions into readable, reusable **flows** — a functional replacement for the fluent-interface (method-chaining) pattern, with flows that can be defined, validated and stored as **JSON**.
 
 **Documentation: <https://aaltatan.github.io/pyflowstep/>**
