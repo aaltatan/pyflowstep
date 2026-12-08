@@ -1,3 +1,7 @@
+---
+title: Function pipelines in Python, defined in code, JSON or TOML
+---
+
 # pyflowstep
 
 **Compose plain functions into readable, reusable flows.**
